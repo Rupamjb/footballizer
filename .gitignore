@@ -1,5 +1,8 @@
 *.mp4
-.ipynb_checkpoints
+*.avi
+output_videos/
+input_videos/
+*.ipynb_checkpoints
 runs
 football-players-detection-2
 football-field-detection-1
@@ -8,6 +11,7 @@ yolov8n.pt
 yolov8s.pt
 __pycache__
 models/weights
+models/train/*/yolo*.pt
 .conda
 config.py
 old-object_tracker.py
